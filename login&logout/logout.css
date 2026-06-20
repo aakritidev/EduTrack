@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #f7c6ce;
+
+  font-family: Arial, sans-serif;
+
+  padding-right: 120px;
+}
+
+.logout-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logout-card {
+  width: 360px;
+
+  background: white;
+
+  border-radius: 20px;
+
+  padding: 40px;
+
+  text-align: center;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.icon-box {
+  font-size: 80px;
+
+  color: #ff8fab;
+
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #333;
+
+  margin-bottom: 10px;
+}
+
+p {
+  color: #666;
+
+  margin-bottom: 30px;
+}
+
+.button-group {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 15px;
+}
+
+.cancel-btn {
+  text-decoration: none;
+
+  background: #2196f3;
+
+  color: white;
+
+  padding: 15px;
+
+  border-radius: 30px;
+
+  font-weight: bold;
+}
+
+.logout-btn {
+  text-decoration: none;
+
+  border: 2px solid #4fc3f7;
+
+  color: #2196f3;
+
+  padding: 15px;
+
+  border-radius: 30px;
+
+  font-weight: bold;
+}
+
+.cancel-btn:hover {
+  opacity: 0.9;
+}
+
+.logout-btn:hover {
+  background: #4fc3f7;
+
+  color: white;
+}
